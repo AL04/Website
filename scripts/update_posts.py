@@ -17,7 +17,7 @@ from urllib.parse import urlsplit, urlunsplit
 
 FEEDS = {
     "Medium": "https://medium.com/feed/@alessandrolevi",
-    "Substack": "https://alessandrolevi.substack.com/feed",
+    "Substack": "",
 }
 
 ROOT = Path(__file__).resolve().parent.parent
